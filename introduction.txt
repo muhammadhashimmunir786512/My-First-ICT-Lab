@@ -4,3 +4,4 @@ This is my first repository.
 I am learning how version control works.
 Today I learned how to clone a GitHub repository.
 I am learning how to use git bash.
+I am learning how to use Git and GitHub.
